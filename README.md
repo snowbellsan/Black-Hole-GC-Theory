@@ -1,7 +1,7 @@
 # 🌌 Black Hole Garbage Collector Theory – Interactive Universe Simulation
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?logo=github)](https://snowbellsan.github.io/YOUR_REPO_NAME/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?logo=github)](https://snowbellsan.github.io/Black-Hole-GC-Theory/)
 [![Built with HTML5 Canvas](https://img.shields.io/badge/Built%20with-HTML5%20Canvas-blue?logo=html5)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
 > **"If the universe is a giant computer simulation, black holes might be its garbage collectors — reclaiming and recycling cosmic memory to keep the system running forever."**
